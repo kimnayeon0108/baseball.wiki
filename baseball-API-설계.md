@@ -116,7 +116,7 @@
     "teamId": 1,
     "records": [
         {
-            "name": "오재일",
+            "name": "나지완",
             "position": "타자",
             "atBat": 3,
             "hit": 1,
@@ -124,7 +124,7 @@
             "average": 3.0
         },
         {
-            "name": "구자욱",
+            "name": "김유신",
             "position": "타자",
             "atBat": 3,
             "hit": 1,
@@ -132,7 +132,7 @@
             "average": 3.0
         },
         {
-            "name": "박해민",
+            "name": "김선빈",
             "position": "타자",
             "atBat": 3,
             "hit": 1,
@@ -140,7 +140,7 @@
             "average": 3.0
         },
         {
-            "name": "김상수",
+            "name": "박정우",
             "position": "타자",
             "atBat": 3,
             "hit": 1,
@@ -148,7 +148,7 @@
             "average": 3.0
         },
         {
-            "name": "이학주",
+            "name": "이창진",
             "position": "타자",
             "atBat": 3,
             "hit": 1,
@@ -156,7 +156,7 @@
             "average": 3.0
         },
         {
-            "name": "오승환",
+            "name": "김태진",
             "position": "타자",
             "atBat": 3,
             "hit": 1,
@@ -164,7 +164,7 @@
             "average": 3.0
         },
         {
-            "name": "호세 피렐라",
+            "name": "이진영",
             "position": "타자",
             "atBat": 3,
             "hit": 1,
@@ -172,7 +172,7 @@
             "average": 3.0
         },
         {
-            "name": "김지찬",
+            "name": "최형우",
             "position": "타자",
             "atBat": 3,
             "hit": 1,
@@ -180,7 +180,7 @@
             "average": 3.0
         },
         {
-            "name": "강민호",
+            "name": "최원준",
             "position": "타자",
             "atBat": 3,
             "hit": 1,
