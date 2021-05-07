@@ -1,4 +1,4 @@
-### 팀정보 
+### 팀정보 조회
 - GET
 - /teams
 ```
@@ -141,7 +141,18 @@
 ]
 ```
 
-### 선수별 게임 record
+### 선수별 record 추가
+- POST
+- /teams/{teamId}/{memberId}/record
+```
+{
+    "atBat": 4,
+    "hit": 2,
+    "out": 2
+}
+```
+
+### 선수별 게임 record 조회
 - GET
 - /teams/{teamId}/records
 ```
@@ -223,8 +234,17 @@
     ]
 }
 ```
+### 팀별 score 추가
+- POST
+- /games/{teamId}/score
+```
+{
+    "inningNumber": 1,
+    "score": 1
+}
+```
 
-### 팀별 score
+### 팀별 score 조회
 - GET
 - /games/{gameId}/scores
 ```
