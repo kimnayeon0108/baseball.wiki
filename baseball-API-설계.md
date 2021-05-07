@@ -229,15 +229,31 @@
 - /games/{gameId}/scores
 ```
 {
-    "teamId": 1,
-    "scores": [
+    "gameId": 1,
+    "teamScores": [
         {
-            "inningNumber": 1,
-            "score": 1
+            "teamId": 1,
+            "teamName": "KIA 타이거즈",
+            "scores": [
+                {
+                    "inningNumber": 1,
+                    "score": 1
+                },
+                {
+                    "inningNumber": 2,
+                    "score": 0
+                }
+            ]
         },
         {
-            "inningNumber": 2,
-            "score": 1
+            "teamId": 2,
+            "teamName": "NC 다이노즈",
+            "scores": [
+                {
+                    "inningNumber": 1,
+                    "score": 1
+                }
+            ]
         }
     ]
 }
