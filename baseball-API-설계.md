@@ -154,84 +154,159 @@
 
 ### 선수별 게임 record 조회
 - GET
-- /teams/{teamId}/records
+- /games/{gameId}/members
+- 아직 record가 없는 선수들의 atBat, hit, out은 0을 갖도록(프론트 요청)
 ```
 {
-    "teamId": 1,
-    "records": [
-        {
-            "name": "나지완",
-            "position": "타자",
-            "atBat": 3,
-            "hit": 1,
-            "out": 1,
-            "average": 3.0
-        },
-        {
-            "name": "김유신",
-            "position": "타자",
-            "atBat": 3,
-            "hit": 1,
-            "out": 1,
-            "average": 3.0
-        },
-        {
-            "name": "김선빈",
-            "position": "타자",
-            "atBat": 3,
-            "hit": 1,
-            "out": 1,
-            "average": 3.0
-        },
-        {
-            "name": "박정우",
-            "position": "타자",
-            "atBat": 3,
-            "hit": 1,
-            "out": 1,
-            "average": 3.0
-        },
-        {
-            "name": "이창진",
-            "position": "타자",
-            "atBat": 3,
-            "hit": 1,
-            "out": 1,
-            "average": 3.0
-        },
-        {
-            "name": "김태진",
-            "position": "타자",
-            "atBat": 3,
-            "hit": 1,
-            "out": 1,
-            "average": 3.0
-        },
-        {
-            "name": "이진영",
-            "position": "타자",
-            "atBat": 3,
-            "hit": 1,
-            "out": 1,
-            "average": 3.0
-        },
-        {
-            "name": "최형우",
-            "position": "타자",
-            "atBat": 3,
-            "hit": 1,
-            "out": 1,
-            "average": 3.0
-        },
-        {
-            "name": "최원준",
-            "position": "타자",
-            "atBat": 3,
-            "hit": 1,
-            "out": 1,
-            "average": 3.0
-        }
-    ]
+  gameId: 1,
+  home: [
+    {
+      id: 1,
+      name: "김선빈",
+      position: "타자",
+      atBat: 0,
+      hit: 0,
+      out: 0
+    },
+    {
+      id: 2,
+      name: "김태진",
+      position: "타자",
+      atBat: 0,
+      hit: 0,
+      out: 0
+    },
+    {
+      id: 3,
+      name: "박정우",
+      position: "타자",
+      atBat: 0,
+      hit: 0,
+      out: 0
+    },
+    {
+      id: 4,
+      name: "최원준",
+      position: "타자",
+      atBat: 0,
+      hit: 0,
+      out: 0
+    },
+    {
+      id: 5,
+      name: "최형우",
+      position: "타자",
+      atBat: 0,
+      hit: 0,
+      out: 0
+    },
+    {
+      id: 6,
+      name: "이진영",
+      position: "타자",
+      atBat: 0,
+      hit: 0,
+      out: 0
+    },
+    {
+      id: 7,
+      name: "나지완",
+      position: "타자",
+      atBat: 0,
+      hit: 0,
+      out: 0
+    },
+    {
+      id: 8,
+      name: "이창진",
+      position: "타자",
+      atBat: 0,
+      hit: 0,
+      out: 0
+    },
+    {
+      id: 9,
+      name: "김유신",
+      position: "투수",
+      atBat: 0,
+      hit: 0,
+      out: 0
+    },
+  ],
+  away: [
+    {
+      id: 10,
+      name: "박민우",
+      position: "타자",
+      atBat: 0,
+      hit: 0,
+      out: 0
+    },
+    {
+      id: 11,
+      name: "김민수",
+      position: "타자",
+      atBat: 0,
+      hit: 0,
+      out: 0
+    },
+    {
+      id: 12,
+      name: "박석민",
+      position: "타자",
+      atBat: 0,
+      hit: 0,
+      out: 0
+    },
+    {
+      id: 13,
+      name: "나성범",
+      position: "타자",
+      atBat: 0,
+      hit: 0,
+      out: 0
+    },
+    {
+      id: 14,
+      name: "이명기",
+      position: "타자",
+      atBat: 0,
+      hit: 0,
+      out: 0
+    },
+    {
+      id: 15,
+      name: "구창모",
+      position: "투수",
+      atBat: 0,
+      hit: 0,
+      out: 0
+    },
+    {
+      id: 16,
+      name: "애런 알테어",
+      position: "타자",
+      atBat: 0,
+      hit: 0,
+      out: 0
+    },
+    {
+      id: 17,
+      name: "모창민",
+      position: "타자",
+      atBat: 0,
+      hit: 0,
+      out: 0
+    },
+    {
+      id: 18,
+      name: "박준영",
+      position: "타자",
+      atBat: 0,
+      hit: 0,
+      out: 0
+    },
+  ],
 }
 ```
 ### 팀별 score 추가
@@ -279,3 +354,6 @@
 }
 ```
 
+### 게임 종료시 데이터 삭제
+- DELETE
+- /games
