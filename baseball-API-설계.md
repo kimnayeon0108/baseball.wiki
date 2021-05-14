@@ -152,7 +152,7 @@
 }
 ```
 
-### 선수별 게임 record 조회
+### 선수별 게임 record 조회 (Game 단위로 조회)
 - GET
 - /games/{gameId}/members
 - 아직 record가 없는 선수들의 atBat, hit, out은 0을 갖도록(프론트 요청)
